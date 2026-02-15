@@ -1,0 +1,11 @@
+python-dotenv
+langchain
+langchain-chroma
+langchain-text-splitters
+langchain-community
+langchain-google-genai
+unstructured
+onnxruntime
+chromadb
+google-genai
+tiktoken
