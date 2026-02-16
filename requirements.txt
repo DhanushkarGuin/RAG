@@ -9,3 +9,6 @@ onnxruntime
 chromadb
 google-genai
 tiktoken
+fastapi 
+uvicorn 
+python-multipart
